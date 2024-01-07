@@ -21,25 +21,6 @@
 
 예시
 ```
-package com.sparta.ticketauction.domain.auction.entity;
-
-import java.time.LocalDateTime;
-
-import org.hibernate.annotations.Comment;
-
-import com.sparta.ticketauction.domain.auction.request.AuctionCreateRequest;
-import com.sparta.ticketauction.global.entity.BaseEntity;
-
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
-import lombok.AccessLevel;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-
 @Getter
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
 @Entity
